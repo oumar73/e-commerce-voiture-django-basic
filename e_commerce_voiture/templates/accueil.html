@@ -1,0 +1,81 @@
+{% extends 'commun.html'%}
+{% load static %}
+{% block contenu %}
+        <section class="accueil">
+            <div class="detail_accueil elems_observatuer1" id="ACCUEIL">
+                <h1 class="h1_accueil">
+                    CONÇUE <span>POUR</span> LA <br> 
+                    PERFORMANCE
+                </h1>
+                <p class="p1_accueil">
+                    voitures d'exeption alliant puissance, élégance et technologie.
+                </p>
+                <p class="p2_accueil_a">
+                    <a href="{% url 'models'%}" class="a1">Decouvrire les Modèles</a>
+                    <a href="" class="a2">Whatsapp</a>
+                </p>
+            </div>
+            <!-- service -->
+            
+        </section>
+        <a href="{% url 'models'%}" class="decouvrir_centre">Decouvrire les Modèles <span>→</span></a>
+        <div class="service">
+            <div class="service_performance service_detail elems_observatuer1">
+                <img src="{% static 'image/compteur.jpeg' %}" alt="compteur service" width="20px">
+                <div>
+                    <h3>PERFORMANCE</h3>
+                    <h6>
+                        Des moteurs puissantes <br>
+                        pour des sensation uniques
+                    </h6>
+                </div>
+            </div>
+            <div class="service_securite service_detail elems_observatuer1">
+                <img src="{% static 'image/securite.jpeg' %}" alt="securite service" width="20">
+                <div>
+                    <h3>SÉCURITÉ</h3>
+                    <h6>
+                        Technologie avancé pour pour <br>
+                        votre sécurité
+                    </h6>
+                </div>
+            </div>
+            <div class="service_design service_detail elems_observatuer1">
+                <img src="{% static 'image/crayon.jpeg' %}" alt="crayon service" width="20">
+                <div>
+                    <h3>DESIGN</h3>
+                    <h6>
+                        Un design modernce et <br>
+                        aérodynamique
+                    </h6>
+                </div>
+            </div>
+            <div class="service_premium service_detail elems_observatuer1">
+                <img src="{% static 'image/casque.jpeg' %}" alt="casque service" width="20">
+                <div>
+                    <h3>SERVICE PREMIUM</h3>
+                    <h6>
+                        Un accompagnement personnalisé <br>
+                        a chaque étape
+                    </h6>
+                </div>
+            </div>
+            </div>
+        <!-- a propos de nous -->
+        <section class="apropos" id="apropos">
+            <img src="{% static 'image/apropos.jpeg' %}" alt="image a propos de nous" width="200" class="elems_observatuer1">
+            <div>
+                <h2 class="elems_observatuer1">À PROPOS DE NOUS</h2>
+                <p class="elems_observatuer1">
+                    Nous somme une entreprise spécialisé 
+                    dans la vente  de vehicule haut de gamme. <br>
+                    Notre mission : offrir à nos clients des
+                    voitures alliant performances, design et fiabilité <br>
+                    avec un service professionnel et transparent.
+                </p>
+                <a href="" class="a_contacter_maintenant2 elems_observatuer1">Contacter nous maintenant</a>
+            </div>
+        </section>
+        <script src=""></script>
+{% endblock %}
+    

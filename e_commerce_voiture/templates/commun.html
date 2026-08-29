@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+{% load static%}
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>e-commerce-voiture</title>
+    <link rel="stylesheet" href="{% static 'css/style.css'%}">
+</head>
+<body>
+    <header class="header">
+        <h1>BANTANDJÉ <span>AUTO</span></h1>
+        <nav class="navebarre">
+            <a href="/">ACCUEIL</a>
+            <a href="{% url 'models'%}">MODÈLES</a>
+            <!-- <a href="#apropos">À PROPOS</a> -->
+            <a href="#contact">CONTACT</a>
+            <!-- <a href="">MODELE</a> -->
+            <a href="" class="a_contacter_maintenant1 ">Contacter maintenant</a>
+        </nav>
+        <a href="" class="a_contacter_maintenant2">Contacter maintenant</a>
+        <button class="btn_navbarre hidden">&#9776</button>
+    </header>
+    <main>
+        {% block contenu%}
+
+        {% endblock %}
+    </main>
+    <!-- le footer -->
+    <footer id="contact">
+        <div class="footer_reseau elems_observatuer1" >
+            <h2>BANTANDJÉ <span>AUTO</span></h2>
+            <p>L'excellence automobile, <br> conçue pour vous</p>
+            <p class="image_reseau">
+                <a href=""><img src="{% static 'image/facebook.jpeg' %}" alt="reseau facebook" width="30"></a>
+                <a href=""><img src="{% static 'image/whatsapp.jpeg' %}" alt="reseau whatsapp" width="30"></a>
+                <a href="" ><img src="{% static 'image/tiktok.jpeg' %}" alt="reseau tiktok" width="30"></a>
+                <a href=""> <img src="{% static 'image/instagramme.jpeg' %}" alt="resau instagramme" width="30"></a>
+            </p>
+        </div>
+        <div class="footer_lien_rapide elems_observatuer1">
+            <h3>LIENS RAPIDES</h3>
+            <p>Accueil</p>
+            <p>Modele</p>
+            <P>A propos</P>
+            <p>Contact</p>
+        </div>
+        <div class="footer_contact elems_observatuer1">
+            <h3>Contact</h3>
+            <p>Lieu</p>
+            <p>Tel : <a href="">+224 600 00 00 00</a></p>
+            <p>Email : <a href="">email@gmail.com</a></p>
+        </div>
+        <!-- <div></div> -->
+    </footer>
+    <button class="btn_whatsapp elems_observateur2"> <img src="{% static 'image/whatsapp.jpeg' %}" alt="" width="60"> </button>
+    <button class="btn_remonter_haut elems_observateur2"> ↑ </button>
+
+    <!-- <script src="{% static 'js/script.js' %}"></script> -->
+     <script>
+        const navebarre=document.querySelector(".navebarre");
+        // console.log(header);
+        const btn_navbarre=document.querySelector(".btn_navbarre");
+        const a_contacter_maintenant1=document.querySelector(".a_contacter_maintenant1");
+        const a_contacter_maintenant2=document.querySelector(".a_contacter_maintenant2");
+        function verifier_largeur(){
+            if (window.innerWidth<=500){
+                navebarre.classList.add("hidden");
+                a_contacter_maintenant1.classList.remove("hidden");
+                a_contacter_maintenant2.classList.add("hidden");
+                btn_navbarre.classList.remove("hidden");
+            }
+            else{
+                navebarre.classList.remove("hidden");
+                a_contacter_maintenant1.classList.add("hidden");
+                a_contacter_maintenant2.classList.remove("hidden");
+                btn_navbarre.classList.add("hidden");
+            }
+        }
+        window.addEventListener("DOMConctentLoad",verifier_largeur());
+        window.addEventListener("resize",verifier_largeur);
+        // le bouton de la navbarre
+        btn_navbarre.addEventListener("click",()=>{
+            navebarre.classList.toggle("hidden");
+        })
+        // le bouton qui permet de remonter en haut
+        const btn_remonter_haut=document.querySelector(".btn_remonter_haut");
+        btn_remonter_haut.addEventListener("click",()=>{
+            window.scrollTo(
+                {top:0,
+                behavior: "smooth"
+                }
+            )
+        })
+     </script>
+</body>
+</html>

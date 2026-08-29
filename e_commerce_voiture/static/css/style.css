@@ -1,0 +1,350 @@
+html{
+    scroll-behavior: smooth;
+}
+body{
+    padding: 0;
+    margin: 0;
+    background: black;
+}
+.accueil{
+    /* border: 1px solid red; */
+    height: 90vh;
+    background: url("../image/image_accueil.png") center/cover;
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+    /* align-items: center; */
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    /* border: 1px solid blue; */
+    height: 80px;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    background: hsl(214, 20%, 7%);
+    padding: 0 30px;
+    z-index: 1000;
+}
+header h1{
+    color:white;
+    /* border: 1px solid red; */
+}
+header h1 span{
+    color: red;
+}
+.a_contacter_maintenant1,.a_contacter_maintenant2{
+    text-decoration: none;
+    color: white;
+    /* border: 1px solid red; */
+    height: 50px;
+    width: 180px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: red;
+    border-radius: 5px;
+}
+header nav{
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 30px;
+}
+header nav a{
+    text-decoration: none;
+    color: white;
+    position: relative;
+    transition: transform 0.5s;
+    
+}
+nav  a::after{
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -10px;
+    width: 0;
+    height: 3px;
+    background: red;
+    transition: 0.5s;
+}
+
+nav a:hover::after{
+    width: 100%;
+}
+header nav a:hover{
+    transform: scale(1.05);
+}
+.detail_accueil{
+    /* border: 1px solid red; */
+    margin-top: 120px;
+    /* height: auto; */
+    /* background:radial-gradient(circle at bottom left, rgb(17, 17, 17,0.6), transparent); */
+    background: linear-gradient(to bottom,transparent , rgb(9, 9, 9,0.5), transparent );
+}
+.detail_accueil h1{
+    color: white;
+    font-size: 3rem;
+    margin-bottom: 0;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 40px;
+}
+.detail_accueil h1 span{
+    color: red;
+}
+.detail_accueil .p1_accueil{
+    color:rgb(188, 185, 185);
+    font-size: 1.5rem;
+    margin-bottom: 40px;
+    text-align: center;
+    /* background: rgba(7, 0, 0, 0.4); */
+    width: auto;
+    margin-bottom: 50px;
+}
+.detail_accueil .p2_accueil_a{
+    /* border: 1px solid red; */
+    text-align: center;
+}
+.detail_accueil .p2_accueil_a a{
+    text-decoration: none;
+    /* border: 1px solid red; */
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+    /* margin: auto; */
+}
+.detail_accueil .p2_accueil_a .a1{
+    width: 200px;
+    background: red;
+    color: white;
+}
+.detail_accueil .p2_accueil_a .a2{
+    width: 150px;
+    margin-left: 20px;
+    border: 1px solid gray;
+    color: white;
+}
+/* decouvire nos modele : le lien qui se trouve entre accueil et service */
+.decouvrir_centre{
+    text-decoration: none;
+    width: 70%;
+    height: 50px;
+    display: inline-flex;
+    background:hsl(0, 100%, 50%) ;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    margin-left: 13.5%;
+    margin-top: 30px;
+    margin-bottom: 40px;
+    /* font-size: 2rem; */
+}
+.decouvrir_centre span{
+    margin-left: 30px;
+    font-size: 2rem;
+    
+}
+/* service */
+.service{
+    display: flex;
+    justify-content: space-between;
+    /* position: static; */
+    /* border: 1px solid blue; */
+}
+.service_detail h3{
+    /* display: inline-flex; */
+    margin: 10px;
+    color: white;
+}
+.service_detail h6{
+    font-size: 1rem;
+    margin: 10px;
+    color: gray;
+}
+.service_detail{
+    display: flex;
+    /* grid-template-columns: 20% 80%; */
+    /* border: 1px solid red; */
+    width: 25%;
+
+}
+.service_detail img{
+    width: 70px;
+}
+.service_detail div{
+    display: flex;
+    flex-direction: column;
+}
+/* a propos de nous */
+.apropos{
+    /* border: 1px solid red; */
+    display: grid;
+    grid-template-columns: 50% 50%;
+    margin-top: 30px;
+}
+.apropos img{
+    width: 100%;
+    height: 400px;
+}
+.apropos div{
+    /* border: 1px solid blue; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding-left: 50px;
+    background: hsl(202, 25%, 6%);
+}
+.apropos div h2{
+    color: white;
+}
+.apropos div p{
+    color: gray;
+    font-size: 1rem;
+}
+.apropos div a{
+    margin-top: 20px;
+    width: 200px;
+}
+/* le footer */
+/* footer */
+ footer{
+    color: white;
+    display: flex;
+    justify-content: space-around;
+    /* border: 1px solid red; */
+    background: rgb(14, 17, 21);
+    padding-top: 50px;
+    padding-bottom: 50px;
+ }
+
+ footer div p{
+    color: gray;
+  }
+ footer .footer_reseau h2 span{
+    color: red;
+ }
+ footer .footer_reseau img{
+    width: 60px;
+ }
+ /* bouton whatsapp flotant a droite en bas */
+ .btn_whatsapp{
+    position: fixed;
+    bottom: 100px;
+    right: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 70px;
+    background: black;
+    animation: animation_btn_whatsapp 1.5s 3s infinite ease-in-out;
+    z-index: 199;
+ }
+ .btn_whatsapp img{
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+ }
+  .btn_remonter_haut{
+    position: fixed;
+    bottom:20px ;
+    right: 25px;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+    background: hsl(222, 17%, 12%);
+    color: red;
+    border-radius: 50%;
+ }
+ /* le bouton de la navbarr */
+ .btn_navbarre{
+    height: 50px;
+    width: 50px;
+    font-size: 1.6rem;
+    color: red;
+    background-color: transparent;
+    border-radius: 10px;
+ }
+/* hidden qui permet de caher et afficher certains element de la page */
+.hidden{
+    display: none;
+}
+@media (max-width:500px) {
+    header nav{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        /* border: 1px solid red; */
+        position: absolute;
+        top: 80px;
+        right: 0px;
+        width: 100%;
+        background: black;
+        padding: 20px 0;
+        border-bottom-left-radius: 20px;
+        border-bottom-right-radius: 20px;
+    }
+    header nav a{
+        border-bottom: 1px solid gray;
+        width: 100%;
+        text-align: center;
+        padding-bottom: 5px;
+    }
+    header h1{
+        font-size: 1rem;
+    }
+
+    .accueil{
+        height: 70vh;
+    }
+    .accueil h1{
+        font-size: 2rem;
+    }
+    .accueil .p1_accueil{
+        font-size: 1rem;
+    }
+    .accueil .p2_accueil_a{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        font-size:0.7rem ;
+    }
+    .decouvrir_centre{
+        width: 90%;
+        margin-left: 5%;
+    }
+    .service{
+        flex-direction: column;
+        gap: 20px;
+        padding: 0 ;
+    }
+    .service .service_detail{
+        /* border: 1px solid red; */
+        width: 90%;
+        margin: auto;
+        box-shadow: 0 0 1px rgb(116, 114, 114);
+        border-radius: 10px;
+    }
+    .apropos{
+        display: flex;
+        flex-direction: column;
+        /* padding-bottom: 30px; */
+        
+    }
+    footer {
+        display: flex;
+        flex-direction: column;
+        padding-left: 30px;
+    }
+}
